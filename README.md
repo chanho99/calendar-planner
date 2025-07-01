@@ -1,9 +1,9 @@
 # 📅 calendar-planner
-React + Electron
+React + Electron 기반 데스크탑 앱
 
 ## ✅ 주요 기능
 - 달력 기반 일정 관리
-- Electron 기반 데스크탑 앱
+- to-do list 관리
 
 ## 🛠 사용 기술
 - React
