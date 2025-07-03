@@ -1,4 +1,4 @@
-# 📅 calendar-planner (준비중)
+# 📅 calendar-planner (학습용)
 일정과 할 일을 달력 기반의 시각적인 방식으로 한 눈에 관리할 수 있는 데스크탑 위젯
 <br><br><br>
 
