@@ -7,6 +7,7 @@
 - to-do list 관리
 - 완료 여부 시각적 표시
 - 진행률 통계 제공
+- 일정 알림 제공
 - 데스크탑 위젯으로 실행
 - 시작 시 자동 실행
 <br>
@@ -14,6 +15,7 @@
 ## 🛠 사용 기술
 - **Frontend**: React, TypeScript
 - **Desktop App**: Electron
+- **State Management**: Zustand
 <br>
 
 ## ✨ 개발 예정 사항
