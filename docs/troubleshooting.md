@@ -1,4 +1,7 @@
 # 🔍 Troubleshooting
+> 개발 중 겪은 문제와 해결 과정을 기록합니다.
+
+<br>
 
 ## 1. 달력 마지막 주에 칸이 비어 보임
 > 2026-12-03 · `calendar.ts` `calendar.tsx`
