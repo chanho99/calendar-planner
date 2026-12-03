@@ -1,6 +1,6 @@
 # 📅 calendar-planner
-일정과 할 일을 달력에서 한눈에 관리하는 일정 관리 앱
-<br><br><br>
+> 바탕화면에 두고 일정과 할 일을 한눈에 관리하는 일정 관리 앱
+<br>
 
 ## 🛠️ Tech Stack
 <h4>🎨 Frontend</h4>
@@ -9,18 +9,15 @@
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6?style=flat-square&logo=TypeScript&logoColor=white">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-%23646CFF?style=flat-square&logo=Vite&logoColor=white">
 </div>
-<br>
 
 <h4>🖥️ Desktop App</h4>
 <img alt="Electron" src="https://img.shields.io/badge/Electron-%2347848F?style=flat-square&logo=Electron&logoColor=white">
-<br>
 
 <h4>⚙️ Backend</h4>
 <div>
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%235FA04E?style=flat-square&logo=Node.js&logoColor=white">
   <img alt="NestJS" src="https://img.shields.io/badge/NestJS-%23E0234E?style=flat-square&logo=NestJS&logoColor=white">
 </div>
-<br>
 
 <h4>🗄️ Database</h4>
 <div>
@@ -30,20 +27,27 @@
 <br>
 
 ## ✨ Features
+### 일정·할 일
 - 달력 기반 일정 관리
 - to-do list 관리
 - 일정·할 일에 연결되는 메모
 - 미완료 할 일 다음 날로 이월
 - 한 줄 입력으로 일정 등록 (문장에서 날짜·시간 인식)
+
+### 한눈에 보기
 - 중요 일정 D-Day 기능
-- 완료 여부 시각적 표시
+- 완료 여부 표시
 - 진행률 통계 제공
-- 일정 알림 제공
+
+### 데스크톱
+- 바탕화면 고정
 - 시작 시 자동 실행
-- 그룹 달력
+- 일정 알림
+
+### 그룹 달력
   - 그룹을 만든 사람이 리더가 되어 팀원 초대·관리
-  - 그룹 구성원은 그룹 일정만 서로 확인·등록
-  - 개인 일정은 다른 구성원에게 공개되지 않음
+  - 그룹 구성원은 그룹 일정만 공유
+  - 개인 일정은 비공개
 <br>
 
 ## ✅ Planned
