@@ -1,0 +1,41 @@
+.calendar-container {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    min-width: 300px;
+    min-height: 300px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 20%;
+    background-color: lightpink;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.calendar-table {
+    flex: 0 0 80%;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.calendar-table th {
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background-color: lightgreen;
+}
+
+.calendar-table td {
+    box-sizing: border-box;
+    border-radius: 8px;
+    background-color: rgb(179, 205, 246);
+}
+
+.calendar-table td span {
+    font-size: 2vw;
+}
