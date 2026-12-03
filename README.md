@@ -4,8 +4,10 @@
 
 ## 🛠️ Tech Stack
 <h4>🎨 Frontend</h4>
-<img alt="React" src="https://img.shields.io/badge/React-%2361DAFB?style=flat-square&logo=react&logoColor=white">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6?style=flat-square&logo=TypeScript&logoColor=white">
+<div>
+  <img alt="React" src="https://img.shields.io/badge/React-%2361DAFB?style=flat-square&logo=react&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6?style=flat-square&logo=TypeScript&logoColor=white">
+</div>
 <br>
 
 <h4>🖥️ Desktop App</h4>
