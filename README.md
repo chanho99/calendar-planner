@@ -1,5 +1,5 @@
 # 📅 calendar-planner
-일정과 할 일을 달력 기반의 시각적인 방식으로 한 눈에 관리할 수 있는 데스크탑 위젯
+일정과 할 일을 달력에서 한눈에 관리하는 일정 관리 앱
 <br><br><br>
 
 ## 🛠️ Tech Stack
@@ -7,6 +7,7 @@
 <div>
   <img alt="React" src="https://img.shields.io/badge/React-%2361DAFB?style=flat-square&logo=react&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6?style=flat-square&logo=TypeScript&logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-%23646CFF?style=flat-square&logo=Vite&logoColor=white">
 </div>
 <br>
 
@@ -14,32 +15,70 @@
 <img alt="Electron" src="https://img.shields.io/badge/Electron-%2347848F?style=flat-square&logo=Electron&logoColor=white">
 <br>
 
+<h4>⚙️ Backend</h4>
+<div>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%235FA04E?style=flat-square&logo=Node.js&logoColor=white">
+  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-%23E0234E?style=flat-square&logo=NestJS&logoColor=white">
+</div>
+<br>
+
+<h4>🗄️ Database</h4>
+<div>
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-%234479A1?style=flat-square&logo=MySQL&logoColor=white">
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-%232D3748?style=flat-square&logo=Prisma&logoColor=white">
+</div>
+<br>
+
 ## ✨ Features
 - 달력 기반 일정 관리
 - to-do list 관리
+- 일정·할 일에 연결되는 메모
+- 미완료 할 일 다음 날로 이월
+- 한 줄 입력으로 일정 등록 (문장에서 날짜·시간 인식)
 - 중요 일정 D-Day 기능
 - 완료 여부 시각적 표시
 - 진행률 통계 제공
 - 일정 알림 제공
-- 데스크탑 위젯으로 실행
 - 시작 시 자동 실행
+- 그룹 달력
+  - 그룹을 만든 사람이 리더가 되어 팀원 초대·관리
+  - 그룹 구성원은 그룹 일정만 서로 확인·등록
+  - 개인 일정은 다른 구성원에게 공개되지 않음
 <br>
 
 ## ✅ Planned
-- 기본 UI 디자인
-- 캘린더 기능 구현
-- 일정 추가 기능 구현
-- 체크리스트 기능 구현
-- 통계 구현
-- 메모 기능 구현
-- 데스크탑 위젯화
-- 자동 실행 기능 추가
+- [ ] 기본 UI 디자인
+- [x] 캘린더 기능 구현
+- [ ] 일정 추가 기능 구현
+- [ ] to-do list 기능 구현
+- [ ] 완료 체크 기능 구현
+- [ ] 메모 기능 구현
+- [ ] 미완료 할 일 이월 기능 구현
+- [ ] 한 줄 입력 기능 구현
+- [ ] D-Day 기능 구현
+- [ ] 통계 구현
+- [ ] 데스크톱 애플리케이션화
+- [ ] 일정 알림 기능 구현
+- [ ] 자동 실행 기능 추가
+- [ ] 바탕화면에 고정 기능 구현
+- [ ] 로그인 기능 구현
+- [ ] 그룹 달력 기능 구현
 <br>
 
 ## 🚀 Getting Started
+> Node.js 20.19 이상 (또는 22.12 이상) 필요
+
 ```bash
 git clone https://github.com/chanho99/calendar-planner.git
-cd calendar-planner
+cd calendar-planner/frontend
 npm install
-npm start
+npm run dev
 ```
+브라우저에서 http://localhost:5173 접속
+
+| 명령어 | 설명 |
+| --- | --- |
+| `npm run dev` | 개발 서버 실행 |
+| `npm run build` | 타입 검사 후 배포용 빌드 |
+| `npm run preview` | 빌드 결과 미리보기 |
+| `npm run lint` | ESLint 검사 |
