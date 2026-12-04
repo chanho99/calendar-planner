@@ -1,5 +1,7 @@
 # 📅 calendar-planner
 > 일정, 할 일, D-Day, 알림, 메모를 하나로 묶은 일정 관리 앱
+
+개인용 및 학습용 토이 프로젝트
 <br>
 
 ## 🛠️ Tech Stack
