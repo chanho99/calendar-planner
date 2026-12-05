@@ -94,3 +94,8 @@ npm run dev
 | `npm run preview` | 빌드 결과 미리보기 |
 | `npm run lint` | ESLint 검사 |
 | `npm run test` | 테스트 실행 |
+<br>
+
+## 📚 Docs
+- [📝 Devlog](docs/devlog.md) : 개발 과정에서 한 생각과 고민
+- [🔍 Troubleshooting](docs/troubleshooting.md) : 개발 중 겪은 문제와 해결 과정
