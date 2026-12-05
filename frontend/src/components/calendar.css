@@ -1,41 +1,79 @@
-.calendar-container {
+.calendar {
     display: flex;
     flex-direction: column;
-    width: 100vw;
-    height: 100vh;
-    min-width: 300px;
-    min-height: 300px;
+    flex: 1;
+    min-height: 0;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
 }
 
 .calendar-header {
     display: flex;
-    justify-content: center;
     align-items: center;
-    flex: 0 0 20%;
-    background-color: lightpink;
-    border-radius: 12px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+    user-select: none;
+}
+
+.calendar-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.calendar-nav {
+    display: flex;
+    font-size: 18px;
+}
+
+.calendar-actions {
+    margin-left: auto;
+    display: flex;
+    gap: var(--space-1);
 }
 
 .calendar-table {
-    flex: 0 0 80%;
-    table-layout: fixed;
+    flex: 1;
     width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
 }
 
 .calendar-table th {
-    box-sizing: border-box;
-    border: 1px solid transparent;
-    border-radius: 8px;
-    background-color: lightgreen;
+    height: 28px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-text-muted);
+}
+
+.calendar-table th:first-child {
+    color: var(--color-sunday);
+}
+
+.calendar-table th:last-child {
+    color: var(--color-saturday);
 }
 
 .calendar-table td {
-    box-sizing: border-box;
-    border-radius: 8px;
-    background-color: rgb(179, 205, 246);
+    padding: var(--space-1) var(--space-2);
+    vertical-align: top;
+    border-top: 1px solid var(--color-border);
 }
 
 .calendar-table td span {
-    font-size: 2vw;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+    border-radius: 50%;
+}
+
+.calendar-table td span.today {
+    font-weight: 700;
+    color: #fff;
+    background-color: var(--color-primary);
 }
