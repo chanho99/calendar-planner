@@ -14,11 +14,13 @@ export const getFirstWeekday = (year: number, month: number): number =>
 /**
  * 해당 월의 달력을 주 단위로 나눈 배열.
  * 1일 이전의 빈칸은 null로 채운다.
+ * 달력 마지막 주 빈칸 채우기 추가
  */
 export const buildMonthWeeks = (year: number, month: number): (number | null)[][] => {
     const days: (number | null)[] = [];
     for (let i = 0; i < getFirstWeekday(year, month); i++) days.push(null);
     for (let i = 1; i <= getDaysInMonth(year, month); i++) days.push(i);
+    while (days.length % 7 != 0) days.push(null); // 달력 마지막 주 빈칸 채우기
 
     const weeks: (number | null)[][] = [];
     for (let i = 0; i < days.length; i += 7) weeks.push(days.slice(i, i + 7));
