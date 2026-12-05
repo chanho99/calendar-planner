@@ -1,7 +1,10 @@
-# 📅 EveryPlanner
+# EveryPlanner
 > 일정, 할 일, D-Day, 알림, 메모를 하나로 묶은 일정 관리 앱
+<br>
 
-개인용 및 학습용 토이 프로젝트
+## 📅 Project Information
+- 개발 기간 : 2026.12 - 현재
+- 개발 인원 : 1명 (개인 프로젝트)
 <br><br>
 
 ## 🛠️ Tech Stack
