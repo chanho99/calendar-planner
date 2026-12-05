@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { WEEKDAY_LABELS, addMonths, buildMonthWeeks, isSameDay } from "../lib/calendar";
+import { useToday } from "../hooks/use-today";
 import './calendar.css';
 
 type CalendarProps = {
@@ -9,7 +10,7 @@ type CalendarProps = {
 
 const Calendar: React.FC<CalendarProps> = ({ headerActions }) => {
     const [currentDate, setCurrentDate] = useState(new Date());
-    const today = new Date();
+    const today = useToday();
 
     const year = currentDate.getFullYear();
     const month = currentDate.getMonth();
