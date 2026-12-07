@@ -74,6 +74,7 @@
 - [ ] 일정 알림 기능 구현
 - [ ] 자동 실행 기능 추가
 - [ ] 그룹 달력 기능 구현
+- [ ] 모바일 앱 구현 (React Native, 일정·할 일 연동)
 <br>
 
 ## 🚀 Getting Started
@@ -81,7 +82,7 @@
 
 ```bash
 git clone https://github.com/chanho99/calendar-planner.git
-cd calendar-planner/frontend
+cd calendar-planner/desktop
 npm install
 npm run dev
 ```
