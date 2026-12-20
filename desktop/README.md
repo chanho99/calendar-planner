@@ -1,8 +1,10 @@
 # 🖥️ calendar-planner · desktop
+
 calendar-planner의 데스크톱 앱 부분입니다. React로 만든 화면을 Electron으로 데스크톱 창에 띄울 예정입니다.
 프로젝트 소개와 실행 방법은 [루트 README](../README.md)를 참고하세요.
 
 ## 📁 파일 구조
+
 ```
 desktop/
 ├─ public/            정적 파일 (빌드 시 그대로 복사됨)

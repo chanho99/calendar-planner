@@ -11,7 +11,7 @@ function App() {
   const lockButton = (
     <button
       className="icon-button"
-      onClick={() => setLocked(prev => !prev)}
+      onClick={() => setLocked((prev) => !prev)}
       aria-pressed={locked}
       aria-label={locked ? "위치 잠금 해제" : "위치 잠금"}
       title={locked ? "위치 잠금 해제" : "위치 잠금"}
