@@ -7,7 +7,7 @@ import { globalIgnores } from "eslint/config";
 import eslintConfigPrettier from "eslint-config-prettier/flat";
 
 export default tseslint.config([
-  globalIgnores(["dist"]),
+  globalIgnores(["dist", "dist-electron"]),
   {
     files: ["**/*.{ts,tsx}"],
     extends: [
