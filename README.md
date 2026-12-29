@@ -21,14 +21,14 @@
 
 <h4>⚙️ Backend</h4>
 <div>
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%235FA04E?style=flat-square&logo=Node.js&logoColor=white">
-  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-%23E0234E?style=flat-square&logo=NestJS&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-%23000000?style=flat-square">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-%236DB33F?style=flat-square&logo=springboot&logoColor=white">
 </div>
 
 <h4>🗄️ Database</h4>
 <div>
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-%234479A1?style=flat-square&logo=MySQL&logoColor=white">
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-%232D3748?style=flat-square&logo=Prisma&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-%234169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="Spring Data JPA" src="https://img.shields.io/badge/Spring%20Data%20JPA-%236DB33F?style=flat-square&logo=spring&logoColor=white">
 </div>
 <br>
 
