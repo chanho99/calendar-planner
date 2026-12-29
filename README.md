@@ -21,7 +21,7 @@
 
 <h4>⚙️ Backend</h4>
 <div>
-  <img alt="Java" src="https://img.shields.io/badge/Java-%23000000?style=flat-square">
+  <img alt="Java" src="docs/images/java-badge.svg">
   <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-%236DB33F?style=flat-square&logo=springboot&logoColor=white">
 </div>
 
